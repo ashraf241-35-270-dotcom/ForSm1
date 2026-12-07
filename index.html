@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For You ✿</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i class="cloud c1"></i><i class="cloud c2"></i><i class="halo"></i></div>
+<div id="sparkles" aria-hidden="true"></div>
+
+<main id="stage" class="stage" role="button" tabindex="0" aria-label="Tap here">
+  <div class="layer layer-flower">
+    <svg viewBox="0 -30 300 450" class="art flower-art">
+      <defs>
+        <radialGradient id="pg" cx="50%" cy="95%" r="110%">
+          <stop offset="0" stop-color="#f1c75b"/><stop offset=".45" stop-color="#fff3cf"/><stop offset="1" stop-color="#ffffff"/>
+        </radialGradient>
+        <linearGradient id="pgO" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e9bd4c"/><stop offset=".3" stop-color="#fff1c8"/><stop offset=".75" stop-color="#ffffff"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
+        <linearGradient id="pgM" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e2b13e"/><stop offset=".4" stop-color="#fbe7a6"/><stop offset="1" stop-color="#fffdf3"/></linearGradient>
+        <linearGradient id="pgI" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d49a22"/><stop offset=".5" stop-color="#f5d57a"/><stop offset="1" stop-color="#fff1bf"/></linearGradient>
+        <radialGradient id="cg" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fff0a8"/><stop offset="1" stop-color="#c8921a"/></radialGradient>
+        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7ad"/><stop offset="1" stop-color="#cfa23a"/></linearGradient>
+        <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter>
+      </defs>
+      <g filter="url(#wobble)">
+        <path class="stem" d="M150 165 C146 250 156 320 150 410" fill="none" stroke="#cfa23a" stroke-width="5" stroke-linecap="round"/>
+        <path class="leaf l1" d="M151 300 C190 270 225 275 240 250 C215 235 170 255 151 300Z" fill="url(#lg)" stroke="#b98a22" stroke-width="2"/>
+        <path class="leaf l2" d="M149 340 C110 315 75 320 58 295 C85 282 130 300 149 340Z" fill="url(#lg)" stroke="#b98a22" stroke-width="2"/>
+        <path class="leaf" d="M151 300C185 282 215 268 236 254" fill="none" stroke="#b98a22" stroke-width="1.3" opacity=".7"/>
+        <path class="leaf" d="M149 340C115 322 88 308 62 297" fill="none" stroke="#b98a22" stroke-width="1.3" opacity=".7"/>
+        <g id="petals"></g>
+        <text class="you" x="150" y="12" text-anchor="middle">you</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="layer layer-heart">
+    <svg viewBox="0 -30 300 450" class="art heart-art">
+      <defs>
+        <radialGradient id="hg" cx="32%" cy="26%" r="85%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#fff1bd"/><stop offset=".8" stop-color="#e8bb52"/><stop offset="1" stop-color="#c8921a"/></radialGradient>
+        <radialGradient id="aura" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe49a" stop-opacity=".75"/><stop offset="1" stop-color="#ffe49a" stop-opacity="0"/></radialGradient>
+        <path id="star" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9Z"/>
+        <path id="mini" d="M0 8C-12-2-9-11-3-10C-1-10 0-8 0-7C0-8 1-10 3-10C9-11 12-2 0 8Z"/>
+      </defs>
+      <circle class="aura" cx="150" cy="195" r="150" fill="url(#aura)"/>
+      <g filter="url(#wobble)">
+        <g transform="translate(150 200) scale(1.3) translate(-150 -205)">
+          <path d="M150 300C60 235 55 140 105 125C130 118 148 135 150 155C152 135 170 118 195 125C245 140 240 235 150 300Z" fill="url(#hg)" stroke="#b98a22" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M150 282C76 226 72 152 108 140C128 134 146 148 150 166C154 148 172 134 192 140C228 152 224 226 150 282Z" fill="none" stroke="#fffbe8" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M104 150C90 160 88 182 99 196" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".95"/>
+          <ellipse cx="118" cy="141" rx="9" ry="4" fill="#fff" opacity=".8" transform="rotate(-25 118 141)"/>
+        </g>
+      </g>
+      <g class="orbit" fill="#d8a63a">
+        <use href="#star" x="42" y="110" class="tw"/><use href="#star" x="262" y="130" class="tw t2"/>
+        <use href="#star" x="60" y="300" class="tw t3"/><use href="#star" x="250" y="290" class="tw"/>
+        <use href="#mini" x="150" y="40" class="tw t2"/><use href="#mini" x="25" y="210" class="tw t3"/><use href="#mini" x="278" y="215" class="tw"/>
+      </g>
+    </svg>
+  </div>
+
+  <p class="label"><span class="t-tap">tap here</span><span class="t-love">for you</span></p>
+</main>
+
+<button id="behindBtn" class="behind" type="button" aria-haspopup="dialog">behind</button>
+<div id="codeModal" class="modal" hidden role="dialog" aria-label="Source code">
+  <div class="panel">
+    <div class="bar">
+      <div class="tabs"><button type="button" class="on">index.html</button><button type="button">style.css</button><button type="button">script.js</button></div>
+      <button type="button" id="codeClose" class="x" aria-label="Close">&times;</button>
+    </div>
+    <pre id="codeView" tabindex="0"></pre>
+  </div>
+</div>
+
+<footer>&copy; All rights reserved: Walid Ibne Ashraf Adib 241-35-270</footer>
+<script src="script.js"></script>
+</body>
+</html>
